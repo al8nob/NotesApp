@@ -1,0 +1,13 @@
+.mainPanelRow {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .mainPanelRow {
+    flex-direction: row;
+    gap: 0;
+  }
+}

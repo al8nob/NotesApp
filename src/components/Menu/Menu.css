@@ -1,0 +1,93 @@
+/* main sidebar section */
+.p-sidebar {
+  background-color: var(--primary-600);
+  color: var(--surface-100);
+}
+
+.p-sidebar-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* main sidebar section - header */
+
+.p-skeleton {
+  background-color: #2196f3 !important;
+}
+
+.p-sidebar-close {
+  color: #ccc;
+  display: none;
+}
+
+.p-sidebar-ellipsis {
+  color: #ccc;
+}
+
+.p-sidebar-icon:hover .p-sidebar-ellipsis {
+  color: #222;
+}
+
+/* main sidebar section - content */
+/* sidebar tabs - general */
+.p-custom {
+  padding: 1rem 1rem 1rem 0.7rem !important;
+}
+
+.listItem {
+  padding: 1rem 1rem 1rem 1rem;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
+
+.sidebarNavList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.listItem:hover {
+  background-color: var(--primary-700);
+}
+
+.navigationLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbarCustomBg {
+  background-color: var(--primary-600);
+}
+
+.navbarContainer.close {
+  margin-left: 0;
+  transition: margin-left 0.35s;
+  -webkit-transition: margin-left 0.35s;
+  -moz-transition: margin-left 0.35s;
+  -ms-transition: margin-left 0.35s;
+  -o-transition: margin-left 0.35s;
+}
+
+@media (min-width: 992px) {
+  /* .navbarCustomBg {
+    background-color: white;
+  } */
+  .navbarContainer.open {
+    margin-left: 20rem;
+    transition: margin-left 0.35s;
+    -webkit-transition: margin-left 0.35s;
+    -moz-transition: margin-left 0.35s;
+    -ms-transition: margin-left 0.35s;
+    -o-transition: margin-left 0.35s;
+  }
+}
+
+@media (min-width: 1200px) {
+  .navbarContainer.open {
+    margin-left: 18rem;
+  }
+}

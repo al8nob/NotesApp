@@ -1,0 +1,75 @@
+.layoutContainer.close {
+  margin-left: unset;
+  transition: margin-left 0.35s;
+  -webkit-transition: margin-left 0.35s;
+  -moz-transition: margin-left 0.35s;
+  -ms-transition: margin-left 0.35s;
+  -o-transition: margin-left 0.35s;
+}
+
+.mainPanelRow {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.notesPanelCol::-webkit-scrollbar-button,
+.contentPanelCol::-webkit-scrollbar-button {
+  display: none;
+}
+
+.notesPanelCol::-webkit-scrollbar,
+.contentPanelCol::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notesPanelCol::-webkit-scrollbar-thumb,
+.contentPanelCol::-webkit-scrollbar-thumb {
+  background: #a6a6a6;
+  border-radius: 4px;
+}
+
+a {
+  text-decoration: none;
+  color: unset;
+}
+
+ul {
+  margin: unset;
+  padding: unset;
+}
+
+@media (min-width: 992px) {
+  .layoutContainer.open {
+    margin-left: 20rem;
+    transition: margin-left 0.35s;
+    -webkit-transition: margin-left 0.35s;
+    -moz-transition: margin-left 0.35s;
+    -ms-transition: margin-left 0.35s;
+    -o-transition: margin-left 0.35s;
+  }
+
+  .mainPanelRow {
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .contentPanelCol {
+    width: calc(100% / 2);
+    height: 90vh;
+    overflow: auto;
+  }
+
+  .notesPanelCol {
+    height: 90vh;
+    width: calc(100% / 2);
+    overflow: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .layoutContainer.open {
+    margin-left: 18rem;
+  }
+}

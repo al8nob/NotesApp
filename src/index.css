@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Kanit", sans-serif !important;
+}
+
+.p-button {
+  border-radius: 6px !important;
+  text-align: center;
+}

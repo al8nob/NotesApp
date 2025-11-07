@@ -1,0 +1,122 @@
+.noteSidebar {
+  background-color: #eee;
+  display: flex;
+  flex-direction: column;
+  color: #222;
+}
+.noteSidebar .noteContentRow {
+  display: flex;
+  flex-direction: column;
+}
+
+.noteSidebar .noteActionsCol {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid #bbb;
+}
+
+.noteSidebar .noteActionsCol .actionsContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 0.3rem;
+}
+
+.noteSidebar .noteContentRow .noteContentCol {
+  word-wrap: break-word;
+}
+
+.noteSidebar .noteContentRow .noteContentCol,
+.contentCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.noteSidebar .noteContentRow .noteUpdateCol,
+.contentContainerRow .noteUpdateCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.noteSidebar .noteContentRow .noteContentCol .noteTitle,
+.contentCol .noteTitle {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.noteSidebar .noteContentRow .noteContentCol .scrollPanel {
+  width: 100%;
+  height: 350px;
+}
+
+.p-scrollpanel-bar {
+  background-color: var(--primary-600);
+  transition: background-color 0.15s ease;
+  -webkit-transition: background-color 0.15s ease;
+  -moz-transition: background-color 0.15s ease;
+  -ms-transition: background-color 0.15s ease;
+  -o-transition: background-color 0.15s ease;
+}
+
+.p-scrollpanel-bar:hover {
+  background-color: var(--primary-700);
+}
+
+.noteSidebar .noteContentRow .noteContentCol .scrollPanel .noteItemContentText,
+.contentCol .noteContent {
+  color: #444;
+}
+
+.toolbarBtnsContainer {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.editorBg {
+  background-color: white;
+}
+
+.contentContainer .contentContainerRow {
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  word-wrap: break-word;
+}
+
+.contentContainer .contentContainerRow .noteHeaderCol {
+  display: flex;
+  flex-direction: row;
+  gap: 0.4rem;
+  justify-content: flex-end;
+}
+
+.spinnerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.emptyContentContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyContentContainer .emptyContentText {
+  text-align: center;
+  margin: 0;
+  color: #888;
+  font-weight: 600;
+}
+.customSpinnerBg {
+  color: var(--blue-600) !important;
+}

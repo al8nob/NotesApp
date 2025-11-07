@@ -1,0 +1,46 @@
+.catHeaderRow {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.catHeaderRow .catHeaderNameCol .catName {
+  font-size: 30px;
+}
+
+.catHeaderRow .catHeaderSearch {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.5rem;
+}
+
+.catHeaderRow .catHeaderSearch .catNumNotesText {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.catHeaderRow .catHeaderSearch .searchInput {
+  background-color: #f3f3f3;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
+
+.catHeaderRow .catHeaderSearch .searchInput::placeholder {
+  color: #ababab;
+  font-weight: 400;
+}
+
+.noteDialog {
+  width: 300px;
+  max-width: 500px;
+}
+
+@media (min-width: 560px) {
+  .noteDialog {
+    width: 500px;
+  }
+}
